@@ -7,6 +7,10 @@
 | `gallery-lists.png` | Dark: heading levels, rule, blockquote, lists. |
 | `gallery-tables.png` | Dark: table, code block, callouts. |
 | `gallery-graph.png` | Dark: graph view with the scanning beam. |
+| `gallery-light-reading.png` | Light (photocopy): title, properties, links, highlight, H2. |
+| `gallery-light-lists.png` | Light: heading levels, rule, blockquote, lists. |
+| `gallery-light-tables.png` | Light: checklist, table, code block, callouts. |
+| `gallery-light-graph.png` | Light: graph view with the scanning beam. |
 
 Raw captures (`Screenshot *.png`) are git-ignored; only renamed copies are
 committed.

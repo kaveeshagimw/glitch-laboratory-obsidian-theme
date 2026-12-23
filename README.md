@@ -4,6 +4,8 @@ A theme for [Obsidian](https://obsidian.md) that looks like a slightly chaotic, 
 
 ![Glitch Laboratory](./images/gallery-reading.png)
 
+![Glitch Laboratory in light mode](./images/gallery-light-reading.png)
+
 <details>
 <summary>More screenshots</summary>
 
@@ -18,6 +20,18 @@ A theme for [Obsidian](https://obsidian.md) that looks like a slightly chaotic, 
 **Graph view: the signal map**
 
 ![Graph view](./images/gallery-graph.png)
+
+**Light mode: headings and lists**
+
+![Light mode: headings and lists](./images/gallery-light-lists.png)
+
+**Light mode: tables, code and callouts**
+
+![Light mode: tables, code and callouts](./images/gallery-light-tables.png)
+
+**Light mode: the signal map**
+
+![Light mode: the signal map](./images/gallery-light-graph.png)
 
 </details>
 
