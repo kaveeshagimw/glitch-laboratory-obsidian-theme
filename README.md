@@ -2,6 +2,10 @@
 
 A theme for [Obsidian](https://obsidian.md) that looks like a slightly chaotic, experimental interface. The background is charcoal, the signal colours are acid green, red and electric blue, and the type is set in blocky capitals with its colour channels slightly out of register. Hover an internal link and it breaks up into digital interference for a moment, then settles.
 
+Glitch Laboratory is free and always will be. If it has made your vault a nicer place to think, you can [buy me a coffee](https://buymeacoffee.com/kaveeshaonobsidian). It helps me keep this theme working as Obsidian changes, and make the next one.
+
+<a href="https://www.buymeacoffee.com/kaveeshaonobsidian"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="217" height="60"></a>
+
 ![Glitch Laboratory](./images/gallery-reading.png)
 
 ![Glitch Laboratory in light mode](./images/gallery-light-reading.png)
@@ -93,10 +97,6 @@ The theme bundles no fonts and fetches nothing. It uses the first of these that 
 - Code: **JetBrains Mono**, Space Mono, IBM Plex Mono or Consolas
 
 Space Mono, Space Grotesk and JetBrains Mono are free, and the theme looks best with them installed.
-
-## Support
-
-Glitch Laboratory is free and always will be. If it has made your vault a nicer place to think, you can [buy me a coffee](https://buymeacoffee.com/kaveeshaonobsidian). It helps me keep this theme working as Obsidian changes, and make the next one.
 
 ## Licence
 
